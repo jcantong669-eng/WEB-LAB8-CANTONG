@@ -1,0 +1,16 @@
+type Product {
+    id:ID,
+    name : String
+    price : Float
+}
+
+type Query {
+    getProducts : [Product]
+    getProductById(id: Int): Product
+}
+
+type Mutation {
+    addProduct(name: String, price: Float): Product
+    deleteProductById(id: Int): String
+    updateProductById(id: Int, name: String, price: Float): Product
+}
